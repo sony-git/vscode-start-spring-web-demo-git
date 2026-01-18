@@ -27,7 +27,7 @@ public class CheckService {
   }
 
   public String checkPing() {
-    System.out.println("ping in the service");
+    log.info("ping in the service");
     String response = "ping time " + System.currentTimeMillis();
     response = response + "\n" + extractConfigPropValues();
     log.info("response = " + response);
